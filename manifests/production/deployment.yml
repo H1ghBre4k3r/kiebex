@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: kiebex
-          image: ghcr.io/h1ghbre4k3r/kiebex:26b06a796ce2e35ee9e276532abe2a06d6303119
+          image: ghcr.io/h1ghbre4k3r/kiebex:54aa47ad01db3747a75f6e80b2501a829499e149
           imagePullPolicy: Always
           ports:
             - containerPort: 3000
