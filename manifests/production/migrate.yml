@@ -14,7 +14,7 @@ spec:
       restartPolicy: OnFailure
       containers:
         - name: migrate
-          image: ghcr.io/h1ghbre4k3r/kiebex-migrate:eee28f130478e0d74565464c2c3e2aba7b952710
+          image: ghcr.io/h1ghbre4k3r/kiebex-migrate:63d0b3e5b81db3f60e641f7940e6919ae911caf0
           imagePullPolicy: Always
           command:
             - /bin/sh
@@ -28,7 +28,7 @@ spec:
           resources:
             requests:
               cpu: 50m
-              memory: 64Mi
+              memory: 128Mi
             limits:
               cpu: 200m
               memory: 256Mi

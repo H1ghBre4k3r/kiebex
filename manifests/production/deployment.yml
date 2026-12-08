@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: kiebex
-          image: ghcr.io/h1ghbre4k3r/kiebex:eee28f130478e0d74565464c2c3e2aba7b952710
+          image: ghcr.io/h1ghbre4k3r/kiebex:63d0b3e5b81db3f60e641f7940e6919ae911caf0
           imagePullPolicy: Always
           ports:
             - containerPort: 3000
@@ -29,7 +29,7 @@ spec:
           resources:
             requests:
               cpu: 100m
-              memory: 128Mi
+              memory: 256Mi
             limits:
               cpu: 500m
               memory: 512Mi
